@@ -1,0 +1,7 @@
+target/
+nbproject/private/
+*.class
+# credenciais NUNCA vão para o Git
+tfd.properties
+.idea/
+*.iml

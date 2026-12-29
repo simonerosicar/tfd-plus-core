@@ -1,0 +1,5 @@
+# Copie este arquivo para "tfd.properties" (ele é ignorado pelo Git) e preencha.
+# Alternativa: definir as variáveis de ambiente TFD_DB_URL, TFD_DB_USER e TFD_DB_PASSWORD.
+db.url=jdbc:mysql://localhost:3306/tfd_aviso_mais
+db.user=SEU_USUARIO
+db.password=SUA_SENHA
